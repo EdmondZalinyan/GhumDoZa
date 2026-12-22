@@ -4,7 +4,7 @@ services:
   backend-dev:
     build: .
     ports:
-      - "8080:8080"
+      - "8085:8085"
     environment:
       SPRING_PROFILES_ACTIVE: dev
       DEV_DB_USER: ${DEV_DB_USER}
