@@ -59,7 +59,7 @@ From the repo root:
 docker compose up --build
 ```
 
-API: **http://localhost:8080**. Postgres from the host: **localhost:6789**.
+API: **http://localhost:8085**. Postgres from the host: **localhost:6789**.
 
 ---
 
@@ -79,7 +79,7 @@ On Windows PowerShell:
 
 Or run `GhumDoZaApplication` from the IDE.
 
-Default URL: **http://localhost:8080**
+Default URL: **http://localhost:8085**
 
 
 ## OpenAI (optional) - turned off for now
